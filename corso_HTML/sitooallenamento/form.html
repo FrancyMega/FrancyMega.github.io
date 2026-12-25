@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form</title>
+    <link rel="stylesheet" href="../test/css/global.css"></link>
+  </head>
+  <body>
+    <a href="index.html">index</a>
+
+    <form action="registrazione.php" method="post">
+      <!-- <input type="text" name="cognome" placeholder="inserisci cognome" />
+      <button type="submit">invia</button>
+      <button type="reset">cancella tutto</button>
+
+      <input type="checkbox" name="newsletter" value="si" id="news" />
+      <label for="news">inscrivimi alla newsletter</label>
+
+      <input type="radio" name="genere" value="maschio" id="maschio" />
+      <label for="maschio">maschio</label>
+
+      <input type="radio" name="genere" value="femmina" id="femmina" />
+      <label for="femmina">femmina</label>
+
+      <label>
+        metti lemail:
+        <input type="email" name="email" />
+      </label>
+
+      <label for="città">Città:</label>
+      <select name="città" id="città" >
+        <option value="">seleziona una città</option>
+        <option value="rieti">rieti</option>
+        <option value="roma">roma</option>
+        <option value="napoli">napoli</option>
+      </select> 
+
+      <fieldset>
+        <legend>campi fieldset</legend>
+        <label for="regioni">regione:</label>
+        <select id="regioni" name="regione">
+          <optgroup label="nord">
+            <option value="veneto">veneto</option>
+            <option value="friuli">friuli</option>
+            <option value="liguria">liguria</option>
+          </optgroup>
+          <optgroup label="centro">
+            <option value="lazio">lazio</option>
+            <option value="tosacna">tosacna</option>
+            <option value="molise">molise</option>
+          </optgroup>
+          <optgroup label="sud">
+            <option label="sicilia">sicilia</option>
+            <option label="calabbria">calabbria</option>
+            <option labele="campania">campania</option>
+          </optgroup>
+        </select>
+      </fieldset>
+
+      <button>fatto</button> -->
+
+      <fieldset>
+        <legend>dati personali</legend>
+        <label
+          >Nome:
+          <input name="nome" placeholder="inserisci il tuo nome" required />
+        </label>
+
+        <label
+          >cognome:
+          <input name="cognome" placeholder="inserisci il tuo cognome" />
+        </label>
+
+        <label
+          >Ora e data e di nascita:
+          <input type="datetime-local" name="ore e dat di nascita" />
+        </label>
+
+        <label
+          >Email:
+          <input type="email" name="email" placeholder="esempio@gmail.com" />
+        </label>
+
+        <label
+          >Telefono:
+          <input type="tel" nome="Telefono" />
+        </label>
+
+        <label
+          >Genere:
+          <label>maschio</label>
+          <input type="radio" name="genere" value="maschio" />
+
+          <label>femmmina</label>
+          <input type="radio" name="genere" value="femmina" />
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>esperiena di allenamento</legend>
+        <textarea
+          maxlength="1000"
+          nome="esperienza d allenamento"
+          rows="5"
+          cols="50"
+          placeholder="descrivi la tua esperienza con lo sport o con l'allenamento"
+        ></textarea>
+        <input disabled placeholder="disabilitato">
+        <input type="number" name="max trazioni" min="0" placeholder="max trazioni"/>
+        <input type="number" name="max dip" min="0" placeholder="max dip"/>
+        <label>quante calorie stai mangiando
+          <select name="calorie">
+            <option value="deficit calorico"> deficit calorico</option>
+            <option value="normocalorica">normocalorica</option>
+            <option value="surplus calorico">surplus calorico</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>servizi in offerta</legend>
+        <select name="offerte">
+          <option>scheda personalizzata (1 check al mese)</option>
+          <option>scheda personalizzata + whatsapp ogni giorno</option>
+          <option>scheda personalizzata (1 check al mese) + dieta</option>
+          <option>scheda personalizzata + whatsapp ogni giorno + dieta</option>
+        </select>
+        <label>budget (25-300€)
+          <input type="range" name="budget" min="25" max="300">
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>preferenze</legend>
+        <input type="file" nome="SOLDI">
+      </fieldset>
+      <button type="submit">invia</button>
+      <button type="reset">cancella tutto</button>
+    </form>
+  </body>
+</html>

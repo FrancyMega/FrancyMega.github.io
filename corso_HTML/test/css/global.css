@@ -1,0 +1,217 @@
+body {
+  background-color: rgba(38, 132, 153, 0.513);
+}
+
+h1 {
+  color: rgb(60, 255, 0);
+  background-color: black;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+a:hover {
+  color: red;
+}
+
+button:active {
+  background-color: blue;
+}
+
+input:focus {
+  border: 3px solid green;
+}
+
+input:disabled {
+  opacity: 0.5;
+}
+
+input:valid {
+  border-color: green;
+}
+
+input:invalid {
+  border-color: red;
+}
+
+li:first-child {
+  font-weight: bold;
+}
+
+li:last-child {
+  border-bottom: 2px solid green;
+}
+
+li:nth-child(odd) {
+  background-color: bisque;
+}
+li:nth-child(even) {
+  background-color: purple;
+}
+
+li:nth-child(3n) {
+  color: white;
+}
+
+h1::before {
+  content: "ghgh";
+  color: aqua;
+  font-size: 1.9em;
+}
+
+h1::after {
+  content: "☺";
+  color: aqua;
+  font-size: 1.9em;
+}
+
+h1:last-child {
+  padding: 5px 4px 3px 2px;
+  border: 6px solid red;
+  border-bottom: 4px dotted blue;
+  border-left-color: purple;
+  border-left-style: dotted;
+  margin-left: 3px;
+  width: 200px;
+  height: 100px;
+  box-sizing: content-box;
+}
+
+p:first-of-type::first-line {
+  font-weight: bold;
+  font-size: 1.3em;
+}
+
+p::first-letter {
+  float: left;
+  font-size: 3em;
+}
+
+::selection {
+  color: purple;
+  background-color: aqua;
+}
+
+p::selection {
+  color: rgb(0, 128, 2);
+  background-color: aqua;
+}
+
+p {
+  /* height: 300px; */
+
+  background-image: url("../../sito allenamento/assets/immagini/leg curl.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  background-color: rgb(41, 35, 199);
+
+  border: black solid 7px;
+  border-radius: 25px;
+
+  box-shadow: 20px 40px 70px 14px rgba(0, 0, 0, 0.97);
+
+  background: linear-gradient(
+    70deg,
+    rgb(132, 66, 218) 0%,
+    rgb(39, 144, 71) 50%,
+    rgb(196, 237, 55) 100%
+  );
+}
+
+p:first-of-type {
+  min-width: 600px;
+  max-width: 700px;
+  /* width: ; */
+
+  min-height: 20px;
+  max-height: 50px;
+  /* height:min-content; */
+}
+
+table,
+tr,
+td,
+th {
+  border: 1px solid black;
+  padding: 5px;
+  border-radius: 5px;
+  border-spacing: 5px;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: aquamarine;
+  font-size: 20px;
+  text-align: left;
+}
+
+tr:nth-child(even) {
+  background-color: rgb(68, 112, 242);
+}
+
+tr:nth-child(odd) {
+  background-color: rgb(185, 132, 52);
+}
+
+tr:hover:nth-child(even) {
+  background-color: rgb(12, 55, 183);
+}
+
+tr:hover:nth-child(odd) {
+  background-color: rgb(134, 84, 9);
+}
+
+.wrapped {
+  overflow: scroll;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+  object-fit: fill;
+  object-position: right;
+}
+
+textarea {
+  resize: horizontal;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 5px solid brown;
+}
+/* .form-input {
+
+}
+.form-label {
+
+}
+.form-button {
+
+} */
+
+p.test {
+  all: revert;
+  font-size: 15px;
+  line-height: 1.5;
+  letter-spacing: 4px;
+  word-spacing: 20px;
+
+  color: #ffffff;
+  background-color: #232323;
+  text-shadow:
+    0 0 5px #ffffff,
+    0 0 10px #ffffff,
+    0 0 15px #ffffff,
+    0 0 20px #49ff18,
+    0 0 30px #49ff18,
+    0 0 40px #49ff18,
+    0 0 55px #49ff18,
+    0 0 75px #49ff18;
+}
+
+body {
+  /* font-family: "Arimo", sans-serif; */
+   font-family: "Jim Nightshade", cursive;
+}
