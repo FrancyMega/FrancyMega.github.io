@@ -1,0 +1,221 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background-color: #F1F5F9  ;
+}
+
+.sidebar {
+  height: 100vh;
+  width: 64px;
+  background-color: #1E2535;
+  position: fixed;
+  padding: 10px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  display: none;
+}
+
+
+
+.su,
+.giu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-icons {
+  background-color: rgb(0, 0, 81);
+  border-radius: 20%;
+  padding: 20px;
+  text-decoration: none;
+  transition: all 0.2s ease 0s;
+}
+
+.nav-icons:hover {
+  transform: translateY(-3px) scale(1.05);
+  background-color: rgb(0, 33, 180);
+}
+
+div.container {
+  margin-left: 64px;
+  display: grid;
+  grid-template-columns: 100px 1fr 100px;
+  grid-template-areas:
+    "titolo titolo titolo"
+    "sx main dx";
+}
+
+.mobile-header {
+  border-bottom: 1px solid rgb(167, 167, 167);
+  width: 100%;
+  display: flex;
+  padding: 10px 20px;
+  justify-content: space-between;
+}
+
+@media (min-width: 400px) {
+    .mobile-header  {
+        display: none;
+
+    }
+
+    .sidebar {
+        display: flex;
+    }
+}
+
+
+section.hero-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid rgb(146, 146, 146);
+  background-color:dodgerblue;
+}
+
+div.container-avatar {
+  display: flex;
+  flex-direction: row;
+  border-bottom: 1px solid rgb(146, 146, 146);
+  background-color: #9292da;
+
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #2232ab;
+  background: linear-gradient(
+    90deg,
+    rgba(34, 50, 171, 1) 0%,
+    rgba(112, 49, 214, 1) 51%,
+    rgba(64, 70, 255, 1) 100%
+
+  );
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 10px;
+}
+
+.container-items {
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    list-style-type: none;
+    justify-content: flex-start;
+    padding-block: 10px;
+    gap: 10px;
+    margin-inline: 10px;
+    
+  border-bottom: 1px solid rgb(146, 146, 146);
+}
+
+a {
+  text-decoration: none;
+
+}
+
+.collegamenti {
+    
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    list-style-type: none;
+    justify-content: space-around;
+    padding-block: 10px;
+}
+
+.prima, .dopo {
+  
+  transition: all 0.2s ease-in 0s;
+}
+
+:is(.prima, .dopo):hover {
+  
+  background-color: blue;
+  transform: translateY(-3px) scale(1.05);
+  
+  & a {
+    color: rgb(234, 255, 254);
+  }
+}
+
+
+article {
+    background-color:rgb(255, 255, 255);
+    max-width: 700px;
+    margin: auto;
+    padding-inline: 10px;
+    border-inline: 1px solid rgb(146, 146, 146);;
+}
+.items {
+  text-decoration: none;
+  background-color: rgb(241, 255, 253);
+  padding: 5px;
+  border-radius: 20px;
+
+  transition: all 0.2s ease-in 0s;
+
+  & a {
+    
+  color: rgb(0, 106, 255);
+  }
+}
+
+.items:hover {
+  background-color: blue;
+  transform: translateY(-3px) scale(1.05);
+
+  & a {
+    color: rgb(234, 255, 254);
+  }
+}
+
+p {
+  padding-block: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.titolo {
+  grid-area: titolo;
+  background-color: rgb(255, 0, 0);
+}
+
+.sx {
+  grid-area: sx;
+  background-color: rgb(0, 255, 26);
+}
+
+.main {
+  grid-area: main;
+  background-color: rgb(0, 200, 255);
+}
+
+.dx {
+  grid-area: dx;
+  background-color: rgb(255, 0, 144);
+}
